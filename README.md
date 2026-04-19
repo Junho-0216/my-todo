@@ -7,7 +7,7 @@
 
 ## 배포 URL
 
-👉 **https://junho000216.github.io/my-todo/**
+👉 **https://junho-0216.github.io/my-todo/**
 
 _(배포 완료 후 위 URL로 접속 가능)_
 
