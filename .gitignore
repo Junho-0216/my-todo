@@ -1,0 +1,18 @@
+# Created: 2026-04-19
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+
+# 에디터/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js (혹시 모를 경우 대비)
+node_modules/
+npm-debug.log
+
+# 기타
+*.log

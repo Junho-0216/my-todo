@@ -1,0 +1,50 @@
+<!-- Created: 2026-04-19 -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>My Todo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Todo</h1>
+        </header>
+
+        <section id="progress-section">
+            <!-- 진행률 영역 - Step 4에서 구현 -->
+        </section>
+
+        <section id="input-section">
+            <form id="todo-form">
+                <input
+                    type="text"
+                    id="todo-input"
+                    placeholder="할 일을 입력하세요"
+                    autocomplete="off"
+                >
+                <select id="category-select">
+                    <option value="work">업무</option>
+                    <option value="personal">개인</option>
+                    <option value="study">공부</option>
+                </select>
+                <button type="submit">추가</button>
+            </form>
+        </section>
+
+        <nav id="filter-section">
+            <button type="button" data-filter="all" class="active">전체</button>
+            <button type="button" data-filter="work">업무</button>
+            <button type="button" data-filter="personal">개인</button>
+            <button type="button" data-filter="study">공부</button>
+        </nav>
+
+        <ul id="todo-list">
+            <!-- 할일 목록 - Step 3에서 렌더링 -->
+        </ul>
+    </div>
+</body>
+</html>
